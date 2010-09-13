@@ -11,14 +11,12 @@ git clone git://github.com/pybrain/pybrain.git
 
 h2. Set it up
 
-* If you have setuptools
+* If you have setuptools, run (you may need to do this as superuser on Unix systems):
 <code>
 $ python setup.py install
 </code>
-(you may need to do this as superuser on Unix systems)
 
-* Otherwise
-Update the PYTHONPATH environment variable to include the location of pybrain. 
+* Otherwise: Update the PYTHONPATH environment variable to include the location of pybrain. 
 
 h2. Verify
 
