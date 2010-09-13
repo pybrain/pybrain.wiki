@@ -1,4 +1,4 @@
-"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python allowing you to do "all this":http://www.pybrain.org/pages/features. Rather watch the "video":http://www.youtube.com/watch?v=fEM7YDNonSE ?
+"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python allowing you to do "all this":http://www.pybrain.org/pages/features (here's some of that in a "video":http://www.youtube.com/watch?v=fEM7YDNonSE).
 
 h2. Trying it out
 
