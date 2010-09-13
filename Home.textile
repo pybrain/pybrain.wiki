@@ -1,8 +1,8 @@
-"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python allowing you to do "all this":http://www.pybrain.org/pages/features.
+"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python allowing you to do "all this":http://www.pybrain.org/pages/features. Rather watch the "video":http://www.youtube.com/watch?v=fEM7YDNonSE ?
 
 h2. Trying it out
 
-Look at the [[installation]] instructions. Run some of the example or tutorial scripts.
+Look at the [[installation]] instructions. Run some of the example or tutorial scripts. 
 
 h2. Getting in touch
 
