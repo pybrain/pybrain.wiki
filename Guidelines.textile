@@ -13,6 +13,6 @@ h2. Guidelines
 
 h3. Testing
 
-h3. Cod conventions
+h3. Code conventions
 
 h3. Documentation
