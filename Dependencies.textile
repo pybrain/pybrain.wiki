@@ -1,3 +1,5 @@
+h1. Dependencies
+
 h3. Mandatory: 
 
 * "Python":http://www.python.org/ version 2.5+
@@ -5,8 +7,8 @@ h3. Mandatory:
 
 h3. Recommended:
 
-* "Matplotlib":http://matplotlib.sourceforge.net/ version 0.98+
-* "Setuptools/easy_install":http://peak.telecommunity.com/DevCenter/setuptools
+* "Matplotlib":http://matplotlib.sourceforge.net/ version 0.98+ (for plotting)
+* "Setuptools/easy_install":http://peak.telecommunity.com/DevCenter/setuptools (see also below)
 
 h3. Optional (for specific purposes):
 
@@ -16,3 +18,20 @@ h3. Optional (for specific purposes):
 * PIL (Python Imaging Library)
 * PyOpenGL version 3.0 
 * PyCDF
+
+h2. Getting the dependencies using setuptools
+
+This one way, but maybe the easiest: setuptools is a package that contains Python’s package manager and makes installation of Python packages easier.
+
+* First, verify your Pythonversion is at least 2.5:
+<code>$ python --version</code>
+<code>Python 2.5.2</code>
+
+* get the "bootstrap script":http://peak.telecommunity.com/dist/ez_setup.py and run it (maybe through <code>sudo</code>):
+<code>$ python ez_setup.py</code>
+
+* Install scipy and matplotlib:
+<code>$ easy_install scipy</code>
+<code>$ easy_install matplotlib</code>
+
+
