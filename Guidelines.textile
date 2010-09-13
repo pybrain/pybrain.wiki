@@ -2,15 +2,14 @@ h2. How to contribute?
 
 * Make a github account
 * Fork the pybrain repository
-* Clone your fork locally
-%{color:gray}. Seriously, "clone your fork"? %
+* Clone your fork locally %{color:gray}-- seriously, "clone your fork"?%
 * Make changes, commit locally, push to your fork
 * Make a pull request for one of us to integrate it into the core pybrain branch
 
 h3. Before a pull request
 
 
-h2. Coding guidelines
+h2. Guidelines
 
 h3. Testing
 
