@@ -1,0 +1,76 @@
+h2. Getting your fork
+
+Once you have forked pybrain/pybrain via the github web interface, you can clone it locally.
+
+pre. git clone git\@github.com:<your-username>/pybrain.git
+
+
+h2. Commiting your changes to your fork
+
+After you have done some changes locally to your code, you can push them back to your github fork.
+
+pre. $ git commit -a -m "Awesome change implemented!"
+$ git push
+
+
+h2. Adding the central repository as a remote and getting changes from it
+
+Remotes are bookmarks to git clones/forks/repositories/whateveryounameit in different directories, on different computers. E.g. you can add the central PyBrain as a remote:
+
+pre. $ git remote add central git://github.com/pybrain/pybrain.git
+
+After that, you can fetch changes from the central repository and merge them into your local clone. (This examples assumes that you want changes from the master branch.)
+
+pre. $ git fetch central
+$ git merge central/master
+
+To do both commands in one swipe, you can also do 
+
+pre. $ git pull central
+
+
+h2. What has happened in the central repository since I checked last?
+
+This command gives you a list of the differing changesets between the central master branch and your master branch.
+
+pre. $ git fetch central
+$ git cherry -v central/master master
+
+If you want diff outputs, you can do
+
+pre. $ git fetch central
+$ git diff central/master master
+
+
+h2. My colleague sits right next to me and we want to program together
+
+h3. Getting access to another's repository
+
+There is three easy ways: 
+# Either of you gives the other one an ssh account with read/write access to his repository 
+# Either of you exposes the repository directory over the network
+# Either of you starts a web server (lighttpd installation required)
+
+In case of the first method, you will come up with an url similar to the following:
+
+pre. ssh://<username>@<computername>/path/to/repos
+
+In the second case, it will just be a normal file system path. In the last case, you can use 
+
+pre. $ git instaweb --start
+
+which starts a webserver at
+
+pre. http://<some-up-adress>:1234/
+
+h3. Adding a remote and pulling changes
+
+All these urls can be used to add another remote to github. Say Alice and Bob want to cooperate. Alice then can add Bob as a remote via 
+
+pre. $ git remote add bob <the-url-from-previous-section>
+
+In order to merge in Bob's changes, she can always do 
+
+pre. $ git pull bob
+
+and git will fetch and merge in any changes Bob has committed on his side.
