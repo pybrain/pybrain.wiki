@@ -16,6 +16,10 @@ Make sure that all tests pass and that your new code is sufficiently tested. Als
 
 h3. Bypassing git
 
+Getting involved with a new version control system always includes some time of learning. In some cases, people do not have the time or will to learn right away and first want to get their code running. In that case, you can always download the latest version "here":http://github.com/pybrain/pybrain under "Download". Do your changes in your local folder and send new versions (or even better, patches) to "coredev@python.org":mailto:coredev@python.org.
+
+h3. Already have a clone but no github fork?
+
 In some cases, you may already have a clone of the pybrain repository without a github account. In that case, fork the pybrain project as above on the github wegpage. Now go into your old clone and use @git remote add <your-username> <your-private-clone-url>@. This adds your fork as a "remote", from where you can pull from and push to changes. Then use @git merge <your-username>@ to merge in any changes since you first cloned the project. Afterwards, your local changes can be pushed to github @git push --all <your-username>@.
 
 h2. Guidelines
