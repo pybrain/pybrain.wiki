@@ -27,15 +27,17 @@ h4. Running the tests
 
 Run 
 <pre><code>pybrain/tests/ $ runtests.py</code></pre> 
-to run all the tests. You can run tests more granulary by just executing any test_*.py file in pybrain/tests/unittests/ .
+to run all the tests. You can run tests more granulary by just executing any @test_*.py@ file in @pybrain/tests/unittests/@.
+
 
 h4. Kinds of tests
 
 There are several introductions to writing tests in Python. You can write "unittests":http://www.diveintopython.org/unit_testing/index.html  or "doctests":http://docs.python.org/lib/module-doctest.html, which is more common in PyBrain. 
 
+
 h4. Naming of test files
 
-Test files are put in the pybrain/tests/unittests folder. Naming testing files follows the convention to prefix them with test_ and to use the underscore separated import path as the rest. Say you want to develop a module pybrain.unsupervised.trainers.rbmtrainer. In that case, you'd put a file called `test_unsupervised_trainers_rbmtrainer.py` in the test directory, where you write your tests in.
+Test files are put in the @pybrain/tests/unittests@ folder. Naming testing files follows the convention to prefix them with @test_@ and to use the underscore separated import path as the rest. Say you want to develop a module @pybrain.unsupervised.trainers.rbmtrainer@. In that case, you'd put a file called @test_unsupervised_trainers_rbmtrainer.py@ in the test directory, where you write your tests in.
 
 The naming conventions ensure that the tests are run when the whole test suite is run.
 
@@ -47,13 +49,11 @@ You can put any doctests and unittests in your test file as you like. Furthermor
 <pre><code>from pybrain.tests import runModuleTestSuite
 
 if __name__ == "__main__":
-  runModuleTestSuite(__import__('__main__'))
-</pre></code>
+  runModuleTestSuite(__import__('__main__'))</pre></code>
 
 This assures that the test files can be run as simple scripts. For instance, you can run
 
-<pre><code>trunk/pybrain/tests/unittests $ python test_unsupervised_trainers_rbmtrainer.py
-</pre></code>
+<pre><code>trunk/pybrain/tests/unittests $ python test_unsupervised_trainers_rbmtrainer.py</pre></code>
 
 in order to run tests specific to the rbm trainer. 
 
@@ -61,3 +61,21 @@ in order to run tests specific to the rbm trainer.
 h3. Code conventions
 
 h3. Documentation
+
+Pybrain uses "Sphinx":http://sphinx.pocoo.org as its documentation tool, which is the same Python is using for version 2.6. You can find the current version on the "project homepage":http://pybrain.org/docs.
+
+h4. Dependencies
+
+You will of course need sphinx to build the documentation. The easiest way is via @easy_install@. Just run
+
+<pre><code>$ easy_install Sphinx</code></pre>
+
+In case you don't have easy_install, Python's package manager, installed - run "this script":http://peak.telecommunity.com/dist/ez_setup.py, which will install it for you in a bootstrapping manner.
+
+h4. Building the documentation
+
+Now that Sphinx is on your system, you can go into the documentation directory for sphinx: @docs/sphinx/@ and run
+
+<pre><code>$ sphinx-build -b . .build/</code></pre>
+
+which will create HTML documentation files for you in the @.build/@ directory. Point your browser at @.build/index.html@ and you are set.
