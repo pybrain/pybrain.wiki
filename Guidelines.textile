@@ -31,6 +31,11 @@ h3. Code conventions
 The PyBrain project follows the "Python style guide":http://www.python.org/dev/peps/pep-0008. Other than most Python projects, 
 we follow the "camelCase" way of naming classes and methods. Furthermore, every module should have a @__author__@ variable at the top. It should include the authors' names and email adresses.
 
+h4. Spaces and EOL
+
+If you haven't done yet, configure your editor to remove trailing whitespaces and use proper "newline endings":http://en.wikipedia.org/wiki/Newline: like amost every project, pyBrain uses _only_ unix EOL.
+At your option, you can also configure git for this just setting @core.autocrl@ option to @input@ . See the correspective "Github Help page":http://help.github.com/dealing-with-lineendings/ for more informations.
+
 h3. Testing
 
 Since PyBrain is written in a dynamic language there is no type safety. This makes it hard to detect typing errors. Additionally to the usual benefits of writing tests, tests play a even more important role in collaborative development:
