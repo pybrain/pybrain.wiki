@@ -1,13 +1,13 @@
 h2. Getting your fork
 
-Once you have forked pybrain/pybrain via the github web interface, you can clone it locally.
+Once you have forked pybrain/pybrain via the github web interface, you can clone it locally:
 
 pre. git clone git\@github.com:<your-username>/pybrain.git
 
 
 h2. Commiting your changes to your fork
 
-After you have done some changes locally to your code, you can push them back to your github fork.
+After you have done some changes locally to your code, you can push them back to your github fork:
 
 pre. $ git commit -a -m "Awesome change implemented!"
 $ git push
@@ -15,7 +15,7 @@ $ git push
 
 h2. Adding the central repository as a remote and getting changes from it
 
-Remotes are bookmarks to git clones/forks/repositories/whateveryounameit in different directories, on different computers. E.g. you can add the central PyBrain as a remote:
+Remotes are bookmarks to clones/forks/repositories in different directories (possibly on different computers). This are always identified by an URL, which might be a webadress, a ssh adress or a local file system path.  E.g. you can add the central PyBrain as a remote:
 
 pre. $ git remote add central git://github.com/pybrain/pybrain.git
 
@@ -24,7 +24,7 @@ After that, you can fetch changes from the central repository and merge them int
 pre. $ git fetch central
 $ git merge central/master
 
-To do both commands in one swipe, you can also do 
+To do both commands in one swipe, you can also do:
 
 pre. $ git pull central
 
@@ -36,13 +36,13 @@ This command gives you a list of the differing changesets between the central ma
 pre. $ git fetch central
 $ git cherry -v central/master master
 
-If you want diff outputs, you can do
+If you want diff outputs, you can do:
 
 pre. $ git fetch central
 $ git diff central/master master
 
 
-h2. My colleague sits right next to me and we want to program together
+h2. Programming together with your colleague right next to you
 
 h3. Getting access to another's repository
 
