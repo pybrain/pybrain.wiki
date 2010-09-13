@@ -25,7 +25,9 @@ If you do not write tests, changes to the core of the framework may break functi
 
 h4. Running the tests
 
-Run the script pybrain/tests/runtests.py to run all the tests. You can run tests more granulary by just executing any `test_*.py` file in pybrain/tests/unittests/ .
+Run 
+<pre><code>pybrain/tests/ $ runtests.py</code></pre> 
+to run all the tests. You can run tests more granulary by just executing any test_*.py file in pybrain/tests/unittests/ .
 
 h4. Kinds of tests
 
@@ -33,7 +35,7 @@ There are several introductions to writing tests in Python. You can write "unitt
 
 h4. Naming of test files
 
-Test files are put in the pybrain/tests/unittests folder. Naming testing files follows the convention to prefix them with `test_` and to use the underscore separated import path as the rest. Say you want to develop a module `pybrain.unsupervised.trainers.rbmtrainer`. In that case, you'd put a file called `test_unsupervised_trainers_rbmtrainer.py` in the test directory, where you write your tests in.
+Test files are put in the pybrain/tests/unittests folder. Naming testing files follows the convention to prefix them with test_ and to use the underscore separated import path as the rest. Say you want to develop a module pybrain.unsupervised.trainers.rbmtrainer. In that case, you'd put a file called `test_unsupervised_trainers_rbmtrainer.py` in the test directory, where you write your tests in.
 
 The naming conventions ensure that the tests are run when the whole test suite is run.
 
