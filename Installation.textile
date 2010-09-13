@@ -1,12 +1,10 @@
 h2. Get it
 
-Make sure you have the [[dependencies]].
+* Make sure you have the [[dependencies]].
 
-Option 1: 
-Get the latest stable release from "here":http://github.com/pybrain/pybrain/downloads. Unpack it.
+* Option 1: Get the latest stable release from "here":http://github.com/pybrain/pybrain/downloads. Unpack it.
 
-Option 2: 
-Get the bleeding edge from the git repository:
+* Option 2: Get the bleeding edge from the git repository:
 
 <code>
 git clone git://github.com/pybrain/pybrain.git
@@ -19,7 +17,6 @@ h3. If you have setuptools
 <code>
 $ python setup.py install
 </code>
-
 (you may need to do this as superuser on Unix systems)
 
 h3. Otherwise
@@ -30,33 +27,21 @@ h2. Verify
 
 <code>
 $ python
-
 Python 2.5.2 (r252:60911, Sep 17 2008, 11:21:23)
-
 Type "help", "copyright", "credits" or "license" for more information.
-
 >>> import pybrain
-
 >>>
-
 </code>
 
 Or if you want to be more thorough:
 
 <code>
 $ cd pybrain/tests
-
 $ python runtests.py
-
 INFO Tests found: [...]
-
 ...............................
-
 ----------------------------------------------------------------------
-
 Ran 31 tests in 8.749s
-
 OK
-
 $
 </code>
