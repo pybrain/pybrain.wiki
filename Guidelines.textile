@@ -1,17 +1,29 @@
 h2. How to contribute?
 
-* Make a github account
-* Fork the pybrain repository
-* Clone your fork locally %{color:gray}-- seriously, "clone your fork"?%
-* Make changes, commit locally, push to your fork
-* Make a pull request for one of [[us|developers]] to integrate it into the core pybrain branch.
+h3. Using git
 
-h3. Before a pull request
+If you do not know git, there is some stuff to read before you can get started. We recommend that you start at "the github learning pages"http://learn.github.com/. It will point you to further resources where you can get help. There is a lot of different resources on the web - you can find most of them "here":http://help.github.com/.
+
+If you have made yourself familiar with git, you should check out github. Be sure to register and follow their tutorials on how to connect with github. 
+
+As soon as you have done that, you can fork our project "pybrain/pybrain":http://github.com/pybrain/pybrain. You can then get a local clone and do your changes. 
+
+If you have pushed your changes to your fork, you can send pull requests to us via the github web interface. We will then try to incorporate your changes.
+
+h4. Before a pull request
 
 Make sure that all tests pass and that your new code is sufficiently tested. Also make sure that your code plays well with our coding guidelines. 
 
+h3. Bypassing git
+
+In some cases, you may already have a clone of the pybrain repository without a github account. In that case, fork the pybrain project as above on the github wegpage. Now go into your old clone and use @git remote add <your-username> <your-private-clone-url>@. This adds your fork as a "remote", from where you can pull from and push to changes. Then use @git merge <your-username>@ to merge in any changes since you first cloned the project. Afterwards, your local changes can be pushed to github @git push --all <your-username>@.
 
 h2. Guidelines
+
+h3. Code conventions
+
+The PyBrain project follows the "Python style guide":http://www.python.org/dev/peps/pep-0008. Other than most Python projects, 
+we follow the "camelCase" way of naming classes and methods. Furthermore, every module should have a @__author__@ variable at the top. It should include the authors' names and email adresses.
 
 h3. Testing
 
@@ -56,9 +68,6 @@ This assures that the test files can be run as simple scripts. For instance, you
 <pre><code>trunk/pybrain/tests/unittests $ python test_unsupervised_trainers_rbmtrainer.py</pre></code>
 
 in order to run tests specific to the rbm trainer. 
-
-
-h3. Code conventions
 
 h3. Documentation
 
