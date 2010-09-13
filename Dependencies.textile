@@ -16,6 +16,7 @@ h3. Optional (for specific purposes):
 * PyOde version 1.2
 * PIL (Python Imaging Library)
 * PyOpenGL version 3.0 
+* tk/tkinter
 * PyCDF
 * SCons
 
