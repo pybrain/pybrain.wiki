@@ -2,9 +2,14 @@ h2. Get it
 
 * Make sure you have the [[dependencies]].
 
-* Option 1: Get the latest stable release from "here":http://github.com/pybrain/pybrain/downloads. Unpack it.
+* Option 1: If you have *easy_install*, you can get the latest stable release from the cheeseshop:
+<code>
+$ easy_install pybrain
+</code>
 
-* Option 2: Get the bleeding edge from the git repository:
+* Option 2: Download it from "here":http://github.com/pybrain/pybrain/downloads. Unpack it.
+
+* Option 3: Get the bleeding edge from the git repository:
 <code>
 $ git clone git://github.com/pybrain/pybrain.git
 </code>
