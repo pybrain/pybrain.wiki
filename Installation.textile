@@ -6,7 +6,7 @@ h2. Get it
 
 * Option 2: Get the bleeding edge from the git repository:
 <code>
-git clone git://github.com/pybrain/pybrain.git
+$ git clone git://github.com/pybrain/pybrain.git
 </code>
 
 h2. Set it up
@@ -17,6 +17,9 @@ $ python setup.py install
 </code>
 
 * Otherwise: Update the PYTHONPATH environment variable to include the location of pybrain. 
+<code>
+$ export PYTHONPATH=$PYTHONPATH:`pwd`
+</code>
 
 h2. Verify
 
