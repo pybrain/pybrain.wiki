@@ -1,8 +1,9 @@
 h2. Get it
 
-* Make sure you have the [[dependencies]].
+Make sure you have the [[dependencies]].
 
-* Option 1: If you have *easy_install*, you can get the latest stable release from the cheeseshop:
+
+* Option 1: If you have "setuptools/easy_install":http://wiki.github.com/pybrain/pybrain/dependencies, you can get the latest stable release from the cheeseshop directly, and set up automatically:
 <code>
 $ easy_install pybrain
 </code>
