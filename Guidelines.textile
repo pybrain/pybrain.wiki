@@ -15,6 +15,47 @@ h2. Guidelines
 
 h3. Testing
 
+Since PyBrain is written in a dynamic language there is no type safety. This makes it hard to detect typing errors. Additionally to the usual benefits of writing tests, tests play a even more important role in collaborative development:
+
+ * You can check whether you messed up the code of someone else
+ * Others can check whether they messed up your code
+
+If you do not write tests, changes to the core of the framework may break functionality in the upper levels and this may stay unnoticed for some time.
+
+
+h4. Running the tests
+
+Run the script pybrain/tests/runtests.py to run all the tests. You can run tests more granulary by just executing any `test_*.py` file in pybrain/tests/unittests/ .
+
+h4. Kinds of tests
+
+There are several introductions to writing tests in Python. You can write "unittests":http://www.diveintopython.org/unit_testing/index.html  or "doctests":http://docs.python.org/lib/module-doctest.html, which is more common in PyBrain. 
+
+h4. Naming of test files
+
+Test files are put in the pybrain/tests/unittests folder. Naming testing files follows the convention to prefix them with `test_` and to use the underscore separated import path as the rest. Say you want to develop a module `pybrain.unsupervised.trainers.rbmtrainer`. In that case, you'd put a file called `test_unsupervised_trainers_rbmtrainer.py` in the test directory, where you write your tests in.
+
+The naming conventions ensure that the tests are run when the whole test suite is run.
+
+
+h4. Layout of a test file
+
+You can put any doctests and unittests in your test file as you like. Furthermore, the following lines are crucial:
+
+<pre><code>from pybrain.tests import runModuleTestSuite
+
+if __name__ == "__main__":
+  runModuleTestSuite(__import__('__main__'))
+</pre></code>
+
+This assures that the test files can be run as simple scripts. For instance, you can run
+
+<pre><code>trunk/pybrain/tests/unittests $ python test_unsupervised_trainers_rbmtrainer.py
+</pre></code>
+
+in order to run tests specific to the rbm trainer. 
+
+
 h3. Code conventions
 
 h3. Documentation
