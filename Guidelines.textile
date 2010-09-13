@@ -4,6 +4,8 @@ h3. Using git
 
 If you do not know git, there is some stuff to read before you can get started. We recommend that you start at "the github learning pages"http://learn.github.com/. It will point you to further resources where you can get help. There is a lot of different resources on the web - you can find most of them "here":http://help.github.com/.
 
+You can find some typical git workflows on our [[git example page]].
+
 If you have made yourself familiar with git, you should check out github. Be sure to register and follow their tutorials on how to connect with github. 
 
 As soon as you have done that, you can fork our project "pybrain/pybrain":http://github.com/pybrain/pybrain. You can then get a local clone and do your changes. 
