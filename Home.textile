@@ -6,7 +6,7 @@ You can find "installation instructions":http://pybrain.org/docs/quickstart/inst
 
 h2. Getting in touch
 
-Questions, comments? Drop [developers|us] a line on the "mailing list":http://groups.google.com/group/pybrain/. 
+Questions, comments? Drop us a line on the "mailing list":http://groups.google.com/group/pybrain/. 
 
 h2. Working on it
 
