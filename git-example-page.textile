@@ -2,7 +2,7 @@ h2. Getting your fork
 
 Once you have forked pybrain/pybrain via the github web interface, you can clone it locally:
 
-pre. git clone git\@github.com:<your-username>/pybrain.git
+pre. git clone git@github.com:<your-username>/pybrain.git
 
 
 h2. Commiting your changes to your fork
@@ -26,7 +26,7 @@ $ git merge central/master
 
 To do both commands in one swipe, you can also do:
 
-pre. $ git pull central
+pre. $ git pull central master
 
 
 h2. What has happened in the central repository since I checked last?
@@ -65,13 +65,13 @@ pre. http://<some-up-adress>:1234/
 
 h3. Adding a remote and pulling changes
 
-All these urls can be used to add another remote to github. Say Alice and Bob want to cooperate. Alice then can add Bob as a remote via 
+All these urls can be used to add another remote to github. Say Alice and Bob want to cooperate working on a branch @cake@. Alice then can add Bob as a remote via 
 
 pre. $ git remote add bob <the-url-from-previous-section>
 
 In order to merge in Bob's changes, she can always do 
 
-pre. $ git pull bob
+pre. $ git pull bob cake
 
 and git will fetch and merge in any changes Bob has committed on his side.
 
