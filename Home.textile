@@ -2,7 +2,7 @@
 
 h2. Trying it out
 
-You can find "installation instructions":http://pybrain.org/docs/quickstart/installation.html in our documentation. 
+Look at the [[installation]] instructions. Run some of the example or tutorial scripts.
 
 h2. Getting in touch
 
