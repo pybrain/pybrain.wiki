@@ -34,4 +34,7 @@ This one way, but maybe the easiest: setuptools is a package that contains Pytho
 <code>$ easy_install scipy</code>
 <code>$ easy_install matplotlib</code>
 
+h2. Alternative method for Windows: Enthought
+
+Some users have reported it to be easier to install python and scipy on Windows through Enthought. So if the above does not work for you, check out the "academic distribution":http://www.enthought.com/products/edudownload.php.
 
