@@ -31,7 +31,7 @@ pre. $ git pull central
 
 h2. What has happened in the central repository since I checked last?
 
-This command gives you a list of the differing changesets between the central master branch and your master branch.
+Make sure you have added the pybrain/pybrain repositry as the remote @central@. This command gives you a list of the differing changesets between the central master branch and your master branch.
 
 pre. $ git fetch central
 $ git cherry -v central/master master
@@ -74,3 +74,17 @@ In order to merge in Bob's changes, she can always do
 pre. $ git pull bob
 
 and git will fetch and merge in any changes Bob has committed on his side.
+
+h2. Preparing a patch for email sending 
+
+Make sure you have added the pybrain/pybrain repository as the remote @central@ as explained above. Then pull all changes from the central repository to get up-to-date:
+
+pre. $ git pull central
+
+Generate a set of patch files containing all the changesets in some directory by using:
+
+pre. $ git format-patch -o <some-directory> central/master
+
+you can then either zip those files up and send them to someone (e.g. coredev@python.org :) or use git for this (if you have sendmail configured correctly):
+
+pre. $ git send-email --from <your-email> --to coredev@pybrain.org <some-directory-as-above>
