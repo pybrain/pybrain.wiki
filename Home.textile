@@ -1,5 +1,5 @@
 "PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python. 
 
-Try it out: get the [[ dependencies|PyBrain dependencies ]], clone or fork the source, [[install]] it and have a look at the "tutorials and examples":http://www.pybrain.org/docs/.
+Try it out: get the [[ dependencies|PyBrain dependencies ]], clone or fork the source, [[ install|Installation ]] it and have a look at the "tutorials and examples":http://www.pybrain.org/docs/.
 
 Questions, comments? Drop [[us|Contributors]] a line on the "mailing list":http://groups.google.com/group/pybrain/.
