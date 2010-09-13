@@ -1,4 +1,4 @@
-"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python. 
+"PyBrain":http://www.pybrain.org/ is a modular machine learning library in Python allowing you to do "all this":http://www.pybrain.org/pages/features.
 
 h2. Trying it out
 
@@ -10,4 +10,4 @@ Questions, comments? Drop us a line on the "mailing list":http://groups.google.c
 
 h2. Working on it
 
-We are happy about contributions. See the [[guidelines]] if you want to start developing for pybrain.
+We are happy about contributions. See the [[guidelines]] if you want to start developing for PyBrain.
