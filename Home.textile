@@ -6,8 +6,8 @@ You can find "installation instructions":http://pybrain.org/docs/quickstart/inst
 
 h2. Getting in touch
 
-Questions, comments? Drop "us":http://pybrain.org/pages/contact a line on the "mailing list":http://groups.google.com/group/pybrain/. 
+Questions, comments? Drop [developers|us] a line on the "mailing list":http://groups.google.com/group/pybrain/. 
 
 h2. Working on it
 
-We are happy about contributions. See the [[guidelines]] if you want to develop with us.
+We are happy about contributions. See the [[guidelines]] if you want to start developing for pybrain.
