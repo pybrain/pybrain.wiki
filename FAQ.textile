@@ -13,3 +13,11 @@ Applied to backpropagation, the concept of momentum is that previous changes in 
 In BrainWave, the default learning rate is 0.25 and the default momentum parameter is 0.9. When applying backpropagation to a range of problems, you will often want to use much smaller values than these. For especially difficult tasks, a learning rate of 0.01 is not uncommon.
 
 -- See http://itee.uq.edu.au/~cogs2010/cmc/chapters/BackProp/index2.html
+
+h3. How to choose a Reinforcement Learner?
+
+**NFQ** can be faster or slower than **Q** learning depending on the case. NFQ is able to generalize, and it can solve more complex problems. **SARSA** is another good learner than plays safer than Q. Both should always converge while SARSA may diverge.
+
+See:
+ * RL SARSA vs Q learning with an applet: http://www.cse.unsw.edu.au/~cs9417ml/RL1/algorithms.html
+ * PyBrain RL explained: http://simontechblog.blogspot.co.uk/2010/08/pybrain-reinforcement-learning-tutorial.html
