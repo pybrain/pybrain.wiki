@@ -22,6 +22,15 @@ h2. Set it up
 $ python setup.py install
 </code>
 
+* If the above fails, you can also try installing with pip via:
+<code>
+$ cd pybrain
+</code>
+<code>
+$ sudo pip install .
+</code>
+Alternatively run <code>pip install . --user</code> to install it for the current user only.
+
 * Otherwise: Update the PYTHONPATH environment variable to include the location of pybrain. 
 <code>
 $ export PYTHONPATH=$PYTHONPATH:`pwd`
