@@ -1,6 +1,0 @@
-Hi all,
-
-I have try the guide on installing the pybrain but after following through all those steps my pybrain is still not working. When I try to import pybrain it just display a ImportError: No module named pybrain. Please help.
-
-Regards,
-John
