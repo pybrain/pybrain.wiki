@@ -5,7 +5,7 @@ Make sure you have the [[dependencies]].
 
 * Option 1: If you have "setuptools/easy_install":http://wiki.github.com/pybrain/pybrain/dependencies, you can get the latest stable release from the cheeseshop directly, and set up automatically:
 <code>
-$ easy_install pybrain
+$ easy_install structure pybrain
 </code>
 
 * Option 2: Download it from "here":http://github.com/pybrain/pybrain/downloads. Unpack it.
